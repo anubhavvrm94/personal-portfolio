@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anubhav Verma — Senior PM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">AV</a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="nav__mobile" id="mobileMenu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__content fade-up">
+      <span class="hero__tag">Senior Product Manager · AI/ML · Trust &amp; Safety · Growth</span>
+      <h1 class="hero__name">Anubhav Verma</h1>
+      <p class="hero__subtitle">9 years building AI/ML-driven products at Amazon, Swiggy, and Google Pay — from fraud detection systems protecting 15M+ users to GenAI platforms cutting analytics costs by 25%.</p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__header fade-up">
+        <span class="section__label">About Me</span>
+        <h2 class="section__title">I turn messy, ambiguous problems into products that scale.</h2>
+      </div>
+      <div class="about__grid fade-up">
+        <div class="about__text">
+          <p>I'm a Senior PM with 9 years building AI/ML-driven B2C products at scale — across Trust &amp; Safety, Growth, and GenAI platforms. I've worked embedded inside Amazon's fraud detection org, Google Pay India's growth team, and now Swiggy's Central AI division alongside the CTO/Co-Founder.</p>
+          <p>My edge is navigating technical depth and business outcomes at the same time. I can sit in an ML architecture review in the morning and a C-suite roadmap alignment in the afternoon — and make both move forward.</p>
+          <p>I'm based in Bangalore. Outside work I think a lot about what makes products actually stick, and why most don't.</p>
+        </div>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__number">9+</span>
+            <span class="stat__label">Years of Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">$3.5M+</span>
+            <span class="stat__label">Revenue Growth Driven</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">15M+</span>
+            <span class="stat__label">Users Protected</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">3</span>
+            <span class="stat__label">Industries</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <div class="section__header fade-up">
+        <span class="section__label">Projects &amp; Work</span>
+        <h2 class="section__title">Selected work I'm proud of.</h2>
+      </div>
+      <div class="projects__grid">
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">0→1 · ML Product</span>
+            <span class="project-card__year">Amazon · 2023</span>
+          </div>
+          <h3 class="project-card__title">Async Fraud Detection Engine</h3>
+          <p class="project-card__desc">Amazon's inline fraud system had a structural blind spot: it evaluated one account at one moment — missing coordinated botnet attacks sweeping hundreds of inactive accounts simultaneously. I defined the vision and 3-year roadmap for Amazon's first asynchronous fraud detection engine, using a multi-temporal model (1-min, 1-hr, 1-day windows) with tiered interventions calibrated to confidence levels.</p>
+          <div class="project-card__outcomes">
+            <span>15M+ users protected</span>
+            <span>770bps chargeback reduction</span>
+            <span>$770K bad debt saved annually</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">Revenue · Auth UX</span>
+            <span class="project-card__year">Amazon · 2022</span>
+          </div>
+          <h3 class="project-card__title">$18M Friction Trade-off</h3>
+          <p class="project-card__desc">Amazon's multi-layered sign-in challenges were adding friction without adding security — sequential OTPs from the same channel don't multiply protection, they multiply friction. I rebuilt the challenge logic as dynamic and risk-contingent, ran an A/B testing programme to find the right thresholds, and layered in an OTP phishing detection engine that evaluated session context — not just whether the code was correct.</p>
+          <div class="project-card__outcomes">
+            <span>$18M annual revenue unlocked</span>
+            <span>$476K OTP phishing losses prevented</span>
+            <span>$1.1M SMS costs saved</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">0→1 · Trust &amp; Safety</span>
+            <span class="project-card__year">Amazon · 2021</span>
+          </div>
+          <h3 class="project-card__title">Phishing Fraud — From 8% to Under 3%</h3>
+          <p class="project-card__desc">Phishing fraud was invisible to Amazon's attribute-based risk systems because it inverts every signal: the victim looks risky, the fraudster looks clean. I identified this 8% ATO contributor with zero detection in place, then built a four-pillar strategy — proactive credential resets from clickstream signals, referrer-based detection at sign-in, async post-sign-in evaluation, and phishing domain takedowns.</p>
+          <div class="project-card__outcomes">
+            <span>8% → &lt;3% of ATO volume</span>
+            <span>Proactive resets before fraud occurred</span>
+            <span>New fraud category defined from zero</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">0→1 · GenAI Platform</span>
+            <span class="project-card__year">Swiggy · 2025</span>
+          </div>
+          <h3 class="project-card__title">GenAI Analytics Platform (Text2SQL)</h3>
+          <p class="project-card__desc">Swiggy's analytics team was a bottleneck — ad-hoc data requests took 24–48 hours and MIS costs were ballooning as the business scaled. I led the 0→1 build of a Text2SQL platform: vendor partnership, user research with 50+ internal stakeholders, domain context design per business unit, and a modular architecture that kept the vendor swappable. Reached 60% TAM adoption as active users.</p>
+          <div class="project-card__outcomes">
+            <span>90% reduction in analytics TAT</span>
+            <span>25% MIS cost savings</span>
+            <span>60% TAM adoption</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">Policy · Cross-org Alignment</span>
+            <span class="project-card__year">Amazon · 2024</span>
+          </div>
+          <h3 class="project-card__title">Global Inactive Account Policy — 2B+ Accounts</h3>
+          <p class="project-card__desc">Amazon had more registered accounts than people on Earth — most abandoned. Inactive accounts ran at $2–3 per fraud incident but generated 10% of total fraud volume. I orchestrated Amazon's first global Inactive Account Policy: securing VP-level mandate before pursuing cross-BU alignment (Prime Video, Twitch, IMDB, Audible), navigating legal and privacy requirements across multiple jurisdictions, and using existing lock infrastructure to sidestep an infra bottleneck entirely.</p>
+          <div class="project-card__outcomes">
+            <span>150M accounts locked in initial rollout</span>
+            <span>Inactive fraud: 10% → 7.5% of total ATO</span>
+            <span>First global policy of its kind at Amazon</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">Prioritization · Course Correction</span>
+            <span class="project-card__year">Amazon · 2025</span>
+          </div>
+          <h3 class="project-card__title">Q2 ATO Goal — From RED to GREEN</h3>
+          <p class="project-card__desc">ATOs jumped from 22K to 33K per week mid-quarter. Leadership wanted to stay the course; I identified the roadmap was solving the wrong layer — Payment Method Addition fraud, while OTP and 2FA sign-in fraud on new devices drove 50%+ of the spike. I made the case to move ML line items to Q3, freed bandwidth for weekly pattern analysis, and drove targeted model threshold changes and offline mitigation jobs — all with A/B tests measuring fraud savings against revenue impact.</p>
+          <div class="project-card__outcomes">
+            <span>ATOs back to 22K baseline</span>
+            <span>Goal moved from RED to GREEN</span>
+            <span>Roadmap re-sequenced without losing EoQ delivery</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">Payment Risk · 0→1</span>
+            <span class="project-card__year">Amazon · 2022</span>
+          </div>
+          <h3 class="project-card__title">Payment Method Addition Risk Engine</h3>
+          <p class="project-card__desc">Transaction-level fraud checks were missing a stronger signal hiding earlier in the user journey — the moment a bad actor adds a payment method to a compromised account. I identified this gap, defined the product, and shipped a new risk evaluation engine that evaluated payment method addition events as a fraud signal in their own right, reducing friction for legitimate users while tightening the detection net for fraudsters.</p>
+          <div class="project-card__outcomes">
+            <span>$900K bad debt reduction annually</span>
+            <span>Improved fraud detection with less customer friction</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">Growth · Segmentation</span>
+            <span class="project-card__year">Google Pay India · 2019</span>
+          </div>
+          <h3 class="project-card__title">Google Pay — Feature Adoption &amp; Retention</h3>
+          <p class="project-card__desc">80%+ of Google Pay India users limited activity to P2P transfers. I built a customer segmentation engine using cohort analysis to identify users with high propensity to adopt Bill Payment, Gold, and Recharge features — then partnered with PMMs on targeted campaigns. For Recharge, diagnosed two distinct cohorts (high-failure power users vs. quarterly one-timers), shipped UPI failover, validity notifications, and ladder-progression campaigns to move users from 1 to multiple recharges.</p>
+          <div class="project-card__outcomes">
+            <span>15% cross-feature adoption increase → $2M revenue</span>
+            <span>20% recharge retention increase → $1.5M revenue</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up">
+          <div class="project-card__meta">
+            <span class="project-card__tag">Revenue Recovery · Data Architecture</span>
+            <span class="project-card__year">McKesson · 2018</span>
+          </div>
+          <h3 class="project-card__title">$50M Invisible Revenue — McKesson</h3>
+          <p class="project-card__desc">McKesson had a known but unsolved revenue leakage problem: pharmaceutical chargeback misconfiguration meant they were under-claiming reimbursements from manufacturers, but "closed books" made each unit loss permanent. The real bottleneck wasn't contract logic — it was entity resolution. The same hospital appeared under different names across three systems. I designed an automated contract management system using fuzzy matching to build golden records, mapping entities across manufacturer, GPO, and McKesson databases.</p>
+          <div class="project-card__outcomes">
+            <span>$50M in previously unclaimed annual revenue recovered</span>
+            <span>Scaled across full contract portfolio</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS & EXPERIENCE -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section__header fade-up">
+        <span class="section__label">Skills &amp; Experience</span>
+        <h2 class="section__title">Where I add the most value.</h2>
+      </div>
+
+      <div class="skills__layout">
+        <!-- Skills -->
+        <div class="skills__left fade-up">
+          <h3 class="skills__group-title">Core PM Skills</h3>
+          <div class="skills__list">
+            <div class="skill-item">
+              <span class="skill-item__name">ML/AI Product Strategy</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__name">0→1 Product Definition</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="93"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__name">Data Analysis &amp; SQL</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__name">A/B Testing &amp; Experimentation</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__name">Cross-functional Execution</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__name">Roadmap &amp; Prioritization</span>
+              <div class="skill-item__bar"><div class="skill-item__fill" data-width="91"></div></div>
+            </div>
+          </div>
+
+          <h3 class="skills__group-title" style="margin-top: 2rem;">Product Frameworks</h3>
+          <div class="tools__tags">
+            <span>RICE</span><span>JTBD</span><span>Kano Model</span><span>OST</span>
+            <span>North Star</span><span>Growth Loops</span><span>PMF Assessment</span>
+          </div>
+
+          <h3 class="skills__group-title" style="margin-top: 1.75rem;">Data &amp; Tools</h3>
+          <div class="tools__tags">
+            <span>SQL</span><span>Python</span><span>Snowflake</span><span>BigQuery</span>
+            <span>Looker</span><span>Tableau</span><span>Cohort Analysis</span>
+            <span>Propensity Modeling</span><span>Text2SQL</span><span>Risk Scoring</span>
+          </div>
+
+          <h3 class="skills__group-title" style="margin-top: 1.75rem;">Domain Expertise</h3>
+          <div class="tools__tags">
+            <span>Trust &amp; Safety</span><span>GenAI Platforms</span><span>B2C Marketplace</span>
+            <span>Fintech</span><span>Identity &amp; Privacy</span><span>Consumer Growth</span>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="skills__right fade-up">
+          <h3 class="skills__group-title">Experience</h3>
+          <div class="timeline">
+
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__period">Oct 2025 — Present</span>
+                <h4 class="timeline__role">Senior Product Manager</h4>
+                <span class="timeline__company">Swiggy · Central AI</span>
+                <p class="timeline__desc">Defining GenAI roadmap alongside CTO/Co-Founder across Food, Instamart, and Dineout. Shipped Text2SQL platform (90% TAT reduction, 25% cost savings) and FinOps cost attribution platform for 3 business units.</p>
+              </div>
+            </div>
+
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__period">Aug 2021 — Sep 2025</span>
+                <h4 class="timeline__role">Senior Product Manager</h4>
+                <span class="timeline__company">Amazon · Fraud Detection</span>
+                <p class="timeline__desc">Owned end-to-end fraud detection product strategy. Built Amazon's first async fraud engine (15M+ users), unlocked $18M revenue through auth UX optimisation, eliminated an undetected phishing category contributing 8% of ATO volume, and shipped Amazon's first global Inactive Account Policy across 2B+ accounts.</p>
+              </div>
+            </div>
+
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__period">Aug 2016 — Jul 2021</span>
+                <h4 class="timeline__role">Senior Consultant</h4>
+                <span class="timeline__company">Fractal Analytics · Google Pay &amp; McKesson</span>
+                <p class="timeline__desc">Embedded PM/analyst at Google Pay India (drove $3.5M revenue via segmentation and retention) and McKesson (unlocked $50M in unclaimed revenue through automated contract management).</p>
+              </div>
+            </div>
+
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__period">2012 — 2016</span>
+                <h4 class="timeline__role">B.Tech</h4>
+                <span class="timeline__company">Manipal Academy of Higher Education</span>
+                <p class="timeline__desc">Bachelor of Technology — technical foundation underpinning ML product and data work across career.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <div class="section__header fade-up">
+        <span class="section__label">Contact</span>
+        <h2 class="section__title">Let's build something together.</h2>
+      </div>
+      <div class="contact__layout fade-up">
+        <div class="contact__left">
+          <p>I'm open to senior PM roles, advisory conversations, and interesting problems at the intersection of AI/ML and product. Based in Bangalore — happy to connect.</p>
+          <div class="contact__links">
+            <a href="mailto:anubhav.vrm94@gmail.com" class="contact__link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+              anubhav.vrm94@gmail.com
+            </a>
+            <a href="https://linkedin.com/in/anubhavverma1994" target="_blank" class="contact__link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com" target="_blank" class="contact__link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form__group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Anubhav Verma</span>
+      <span>Built with care ✦</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
