@@ -37,24 +37,6 @@ const observer = new IntersectionObserver((entries) => {
 fadeEls.forEach(el => observer.observe(el));
 
 /* ===========================
-   SKILL BARS
-   =========================== */
-const skillFills = document.querySelectorAll('.skill-item__fill');
-
-const skillObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const fill = entry.target;
-      const target = fill.dataset.width || '0';
-      fill.style.width = target + '%';
-      skillObserver.unobserve(fill);
-    }
-  });
-}, { threshold: 0.3 });
-
-skillFills.forEach(fill => skillObserver.observe(fill));
-
-/* ===========================
    ACTIVE NAV LINK on scroll
    =========================== */
 const sections = document.querySelectorAll('section[id]');
@@ -76,22 +58,40 @@ const sectionObserver = new IntersectionObserver((entries) => {
 sections.forEach(s => sectionObserver.observe(s));
 
 /* ===========================
-   CONTACT FORM (demo handler)
+   CONTACT FORM → Google Forms
    =========================== */
+const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSdMeiXjxAEVT272U1aw9i7ny5QU105BkLqfSPkwi-I7ZaDV8A/formResponse';
+
 const form = document.getElementById('contactForm');
 form.addEventListener('submit', (e) => {
   e.preventDefault();
   const btn = form.querySelector('button[type="submit"]');
-  const original = btn.textContent;
-  btn.textContent = 'Message sent ✓';
+
+  btn.textContent = 'Sending…';
   btn.disabled = true;
-  btn.style.background = 'var(--color-highlight)';
-  btn.style.borderColor = 'var(--color-highlight)';
-  setTimeout(() => {
-    btn.textContent = original;
-    btn.disabled = false;
-    btn.style.background = '';
-    btn.style.borderColor = '';
+
+  fetch(GOOGLE_FORM_URL, {
+    method: 'POST',
+    mode: 'no-cors',
+    body: new FormData(form),
+  }).then(() => {
+    btn.textContent = 'Message sent ✓';
+    btn.style.background = 'var(--color-highlight)';
+    btn.style.borderColor = 'var(--color-highlight)';
     form.reset();
-  }, 3000);
+    setTimeout(() => {
+      btn.textContent = 'Send Message';
+      btn.disabled = false;
+      btn.style.background = '';
+      btn.style.borderColor = '';
+    }, 3000);
+  }).catch(() => {
+    // Fallback to mailto if fetch fails
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const message = document.getElementById('message').value;
+    const subject = encodeURIComponent('Portfolio Contact from ' + name);
+    const body = encodeURIComponent('From: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message);
+    window.location.href = 'mailto:anubhav.vrm94@gmail.com?subject=' + subject + '&body=' + body;
+  });
 });
